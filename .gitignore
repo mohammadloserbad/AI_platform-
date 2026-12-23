@@ -1,0 +1,10 @@
+# Ignore generated database
+spam_database.db
+
+# Ignore trained model files
+spam_model.pkl
+vectorizer.pkl
+
+# Ignore Python cache
+__pycache__/
+*.pyc
